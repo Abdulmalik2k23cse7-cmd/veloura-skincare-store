@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Veloura – Online Skincare & Personal Care Store</title>
+<meta name="description" content="Veloura: affordable, dermatologist-style skincare and personal care delivered across Pakistan.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="topbar">Spend PKR 1,500 for free delivery &nbsp;|&nbsp; Use <b>WELCOME20</b> for 20% off</div>
+<header>
+  <img src="images/logo.svg" alt="Veloura logo" class="logo">
+  <nav>
+    <a href="#catalog">Catalog</a>
+    <a href="#offers">Discounts</a>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+  </nav>
+  <button id="cartBtn">Cart (<span id="cartCount">0</span>)</button>
+</header>
+<section class="hero">
+  <h1>Healthy skin, honest<br>prices.</h1>
+  <p>Skincare and personal care for every skin type, delivered to your door with<br>cash on delivery.</p>
+  <a class="cta" href="#catalog">Shop now</a>
+</section>
+<section id="catalog">
+  <h2>Product Catalog</h2>
+  <div class="filters">
+    <button class="f active" data-cat="All">All</button>
+    <button class="f" data-cat="Face">Face</button>
+    <button class="f" data-cat="Sun Care">Sun Care</button>
+    <button class="f" data-cat="Hair">Hair</button>
+    <button class="f" data-cat="Body">Body</button>
+  </div>
+  <div id="grid" class="grid"></div>
+</section>
+<section id="offers" class="offers">
+  <h2>Discounts &amp; Offers</h2>
+  <div class="offer-grid">
+    <div class="offer"><h3>WELCOME20</h3><p>20% off your first order.</p></div>
+    <div class="offer"><h3>VEL15</h3><p>15% off orders above PKR 4,000.</p></div>
+    <div class="offer"><h3>Free delivery</h3><p>Automatic on orders above PKR 1,500.</p></div>
+    <div class="offer"><h3>Sale badges</h3><p>Selected products carry an automatic discount shown on the card.</p></div>
+  </div>
+</section>
+<section id="about">
+  <h2>About Veloura</h2>
+  <p>Veloura is a B2C online store for skincare and personal care. We source from trusted manufacturers, keep margins fair, and focus on products for South Asian skin and climate: sun protection, oil control and deep hydration.</p>
+</section>
+<section id="contact">
+  <h2>Contact</h2>
+  <p>Email: veloura@gmail.com &nbsp;|&nbsp; WhatsApp: +923198126869</p>
+</section>
+<footer>© 2026 Veloura</footer>
+<aside id="cart" class="cart hidden">
+  <div class="cart-head"><h3>Your cart</h3><button id="closeCart">✕</button></div>
+  <div id="cartItems"></div>
+  <div class="promo"><input id="promo" placeholder="Discount code"><button id="applyPromo">Apply</button></div>
+  <p id="promoMsg" class="msg"></p>
+  <div class="totals">
+    <div><span>Subtotal</span><span id="sub">PKR 0</span></div>
+    <div><span>Sale discount</span><span id="sale">- PKR 0</span></div>
+    <div><span>Code discount</span><span id="codeDisc">- PKR 0</span></div>
+    <div><span>Delivery</span><span id="ship">PKR 0</span></div>
+    <div class="grand"><span>Total</span><span id="total">PKR 0</span></div>
+  </div>
+  <button class="cta full" id="checkout">Place order (Cash on Delivery)</button>
+</aside>
+<script src="script.js"></script>
+</body>
+</html>
